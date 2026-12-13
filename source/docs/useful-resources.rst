@@ -61,7 +61,7 @@ CAD
 
 `Onshape Education Account <https://www.onshape.com/en/education/>`_ --- Onshape's education account creation page.
 
-`SolidWorks Sponsorship <https://app.smartsheet.com/b/form/6762f6652a04487ca9786fcb06b84cb5>`_ --- A link to the application form for free Solidworks licenses for robotics teams.
+`SolidWorks Sponsorship <https://go.3ds.com/SOLIDWORKS-sponsorship>`_ --- A link to the application form for free Solidworks licenses for robotics teams.
 
 Part Libraries
 ^^^^^^^^^^^^^^
