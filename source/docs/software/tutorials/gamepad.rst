@@ -122,6 +122,25 @@ In a ``LinearOpMode`` based TeleOp program, storing both current and previous ga
        }
     }
 
+Built-in Edge Detection
+^^^^^^^^^^^^^^^^^^^^^^^
+
+Since version 10.3, the FTC SDK has edge detection built in, and this is the recommended way to detect button presses and releases. Each button has a ``WasPressed`` and a ``WasReleased`` method, such as ``aWasPressed()`` and ``leftBumperWasReleased()``. For example, inside of a TeleOp loop:
+
+.. code-block::
+
+   if (gamepad1.aWasPressed()) {
+       servo.setPosition(servo.getPosition() + 0.1);
+   }
+
+   if (gamepad1.bWasReleased()) {
+       servo.setPosition(servo.getPosition() - 0.1);
+   }
+
+.. note:: These methods return whether the button was pressed or released since the last time that same method was called. If the result is needed more than once in a loop iteration, call the method once and store the result in a variable.
+
+The following sections explain how edge detection works and how to implement it using the stored gamepad states.
+
 Rising Edge Detector
 ^^^^^^^^^^^^^^^^^^^^
 
