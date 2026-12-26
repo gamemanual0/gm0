@@ -88,6 +88,7 @@ linkcheck_ignore = [
     r".*sdp-si.com.*",
     r".*servocity.com.*",
     r".*stackexchange.com.*",
+    r".*stackoverflow.com.*",
     r".*studica.com.*",
     r".*thingiverse.com.*",
     r".*vexrobotics.com.*",
